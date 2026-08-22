@@ -57,7 +57,7 @@ node remote/dist/main.js
 Runs on any Node ≥20 host (a VM, a container, a PaaS dyno). It is a **public-facing** service —
 it binds `0.0.0.0` deliberately (unlike the local dashboard, which is loopback-only). Terminate
 TLS in front of it (reverse proxy / platform), point `NORTHCINDER_SERVICE_URL` at your closed
-engine, and generate each consumer surface its own `NORTHCINDER_REMOTE_API_KEYS` entry so you can rate-
+engine, and generate for each consumer its own `NORTHCINDER_REMOTE_API_KEYS` entry so you can rate-
 limit and revoke per client. `GET /health` is your readiness/liveness probe.
 
 **This repository does not deploy or operate this bridge.** Ship it with your own pipeline and
