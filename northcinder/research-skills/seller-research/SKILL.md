@@ -88,7 +88,7 @@ Use these exact enums:
 - `sourceRelationship`: `primary`, `independent`, `owner`, `commercial`, or `unknown`, using the definitions above.
 - `sourceUse`: `subject_evidence` for exact-seller factual support; `counterevidence` for a material downside or benign alternative; `commercial_claim` for a seller/platform/affiliate assertion; `context_only` for a lookalike, different merchant, or different geography.
 
-Every `conflicts` entry is an object with a `description` and every relevant `sourceIds`. A material disagreement between an official seller policy and an exact-seller buyer outcome gets one conflict object containing both IDs. A no-outcome search with no publisher/source found is `unknown`; if it was used to test an initial impression, it is counterevidence and appears in `counterevidenceSourceIds`.
+Every `conflicts` entry is an object with a `description` and all relevant `sourceIds`. A material disagreement between an official seller policy and an exact-seller buyer outcome gets one conflict object containing both IDs. A no-outcome search with no publisher/source found is `unknown`; if it was used to test an initial impression, it is counterevidence and appears in `counterevidenceSourceIds`.
 
 ```json
 {
