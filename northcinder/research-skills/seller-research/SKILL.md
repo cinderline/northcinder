@@ -179,7 +179,7 @@ Internal source ledger: `brightsound-storefront → commercial`; `brightsound-re
     "observedAt": "2026-08-19T12:07:00Z",
     "confidence": "unverified",
     "conflicts": [],
-    "unknowns": ["The storefront does not identify a legal merchant, and testimonials identify neither transactions nor independent collection method."]
+    "unknowns": ["The storefront does not identify a legal merchant, and testimonials identify neither transactions nor an independent collection method."]
   },
   {
     "lane": "seller",
