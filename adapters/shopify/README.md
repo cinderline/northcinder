@@ -67,4 +67,4 @@ a current native Shopify response revalidates them. NorthCinder does not receive
 
 `pnpm test` is offline and uses historical captured responses plus fixtures. A fixture passing does
 not prove current third-party access. `pnpm live-check` contacts real stores only when explicitly run;
-no live run is included in this repository acceptance evidence.
+no live run is included in this repository's acceptance evidence.
